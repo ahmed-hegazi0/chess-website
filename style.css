@@ -1,0 +1,43 @@
+:root{
+    --board-side: 400px;
+    --board-border: 0.5px;
+}
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+html, body{
+    height: 100%;
+}
+body{
+    background-color: lightgrey;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.board{
+    background-color: lightcoral;
+    height: calc(var(--board-side)+8*var(--board-border));
+    width: calc(var(--board-side)+8*var(--board-border));
+    display: grid;
+    grid-template-rows: repeat(8, 1fr);
+    grid-template-columns: repeat(8, 1fr);
+    grid-column-gap: 0px;
+    grid-row-gap: 0px;
+    border: var(--board-border) solid black;
+}
+.square{
+    height: calc(var(--board-side) / 8);
+    width: calc(var(--board-side) / 8);
+    border: var(--board-border) solid black;
+    padding: 2px;
+}
+.black-square{
+    background-color: rgb(83, 83, 83);
+    color: white;
+}
+.white-square{
+    background-color: white;
+    color: black;
+}
